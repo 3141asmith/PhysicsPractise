@@ -37,6 +37,8 @@
 .ocr-practical-link,.ocr-notes-end{padding:16px 18px;border-radius:8px;background:var(--paper,#fff);line-height:1.7}
 .ocr-notes-end{margin-top:18px}
 .ocr-course-module code,.ocr-topic-note code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.92em}
+.ocr-math{display:inline-block;max-width:100%;overflow:hidden;vertical-align:middle;padding:2px 0}
+.ocr-math .katex{white-space:nowrap}
 .ocr-pag-grid{margin-top:20px}
 .ocr-pag{border-top:3px solid var(--green)}
 .ocr-pag-number{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--green)}

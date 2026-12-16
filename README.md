@@ -2,7 +2,7 @@
 
 ## Required practicals
 
-The A Level landing page links to `ocr.html`, a separate full-course OCR Physics A (H556) guide with topic notes for all six modules. It labels syllabus differences against AQA 7408, summarises OCR’s three written components, and lists all 12 flexible Practical Activity Groups with official source links. These OCR resources do not relabel or replace the AQA question bank or the AQA required-practical guides. The OCR page and stylesheet are included in the static/mobile public asset list.
+The A Level landing page links to `ocr.html`, a separate full-course OCR Physics A (H556) guide with topic notes for all six modules and KaTeX-rendered equations. It labels syllabus differences against AQA 7408, summarises OCR’s three written components, and lists all 12 flexible Practical Activity Groups with official source links. These OCR resources do not relabel or replace the AQA question bank or the AQA required-practical guides. The OCR page, stylesheet and equation renderer are included in the static/mobile public asset list.
 
 Required practical 3 offers three separately selectable guides: electronic free fall, a ball with a hand-held timer, and an inclined cart with two light gates. Each has its own theory, method, diagram, data, evaluation and questions. The ramp guide distinguishes along-track acceleration from g and discusses friction, gate event definitions and wheel inertia. Setup selection and section links are bookmarkable.
 
