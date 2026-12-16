@@ -2,6 +2,8 @@
 
 ## Required practicals
 
+The A Level landing page links to `ocr.html`, a separate OCR Physics A (H556) guide. It labels OCR-specific syllabus differences against AQA 7408, summarises OCR’s three written components, and lists all 12 flexible Practical Activity Groups with official source links. These OCR notes do not relabel or replace the AQA question bank or the AQA required-practical guides. The OCR page and stylesheet are included in the static/mobile public asset list.
+
 Required practical 3 offers three separately selectable guides: electronic free fall, a ball with a hand-held timer, and an inclined cart with two light gates. Each has its own theory, method, diagram, data, evaluation and questions. The ramp guide distinguishes along-track acceleration from g and discusses friction, gate event definitions and wheel inertia. Setup selection and section links are bookmarkable.
 
 Mathematical text uses the bundled KaTeX fonts and renderer offline. Key equations and worked calculations use display LaTeX (`\[...\]`), with incidental variables and quantities inline (`\(...\)`). This applies to the required practicals, A Level notes, GCSE notes, questions, hints and solutions. Write new formulae explicitly in LaTeX; the shared formatter also supports the existing bank’s common word and Unicode notation. Wide equations and tables scroll inside their containers on phones. `npm test` validates the authored mathematics; `npm run test:math` checks rendering, navigation and mobile layouts in Edge and saves local screenshots under `artifacts/math/`.
